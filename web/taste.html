@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Rind · Taste a wheel</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><main class="guest"><span class="logo"><img src="icon.svg" alt="">Rind</span>
+<div class="panel"><h1>Invalid invitation</h1>
+<form hidden>
+<label>Your nickname<input name="who" maxlength="80" required></label>
+<label>Rating<select name="score"><option value="5">★★★★★</option><option value="4">★★★★☆</option><option value="3">★★★☆☆</option><option value="2">★★☆☆☆</option><option value="1">★☆☆☆☆</option></select></label>
+<label>How was it?<textarea name="note" maxlength="900"></textarea></label>
+<button class="primary">Prepare reply</button></form>
+<section hidden><p>Send this code to the cheesemaker. It contains your rating, nickname and notes.</p>
+<textarea readonly aria-label="Reply code"></textarea>
+<button type="button" class="primary">Share reply</button><p role="status"></p></section></div></main>
+<script src="taste.js"></script></body></html>

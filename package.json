@@ -1,0 +1,19 @@
+{
+  "name": "rind-journal",
+  "productName": "Rind",
+  "private": true,
+  "version": "0.2.1",
+  "main": "desktop.cjs",
+  "scripts": {
+    "start": "electron .",
+    "package": "node package-desktop.mjs",
+    "test": "node tests/run.cjs",
+    "benchmark": "node tests/run.cjs --benchmark"
+  },
+  "devDependencies": {
+    "electron": "45.8.2"
+  },
+  "license": "MIT",
+  "description": "A local-first journal for plant-based cheesemaking",
+  "repository": "github:theofuhrmann/rind"
+}
